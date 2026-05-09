@@ -68,3 +68,20 @@ DELIMITER ;
 -- CALL CalculateTotalSum();
 -- CALL ShowEvenNumbers();
 -- CALL CalculateShoppingTotal();
+
+
+
+## Bukti Eksekusi Program
+Berikut adalah hasil running dari Stored Procedure:
+
+### 1. Menampilkan Angka 1-10
+![Hasil No 1](hasil1.png)
+
+### 2. Total Angka 1-20
+![Hasil No 2](hasil2.png)
+
+### 3. Bilangan Genap 2-20
+![Hasil No 3](hasil3.png)
+
+### 4. Total Belanja Pelanggan
+![Hasil No 4](hasil4.png)
